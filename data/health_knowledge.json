@@ -1,0 +1,47 @@
+[
+	{
+		"title": "WHO Guidelines on Physical Activity and Sedentary Behaviour (2020): Adults",
+		"source_url": "https://www.who.int/publications/i/item/9789240015128",
+		"keywords": ["physical activity", "exercise", "fitness", "walking", "aerobic", "adults", "minutes", "moderate", "vigorous", "weekly", "muscle strengthening", "strength training", "resistance training", "build muscle", "muscle gain", "workout"],
+		"text": "For adults, WHO recommends 150 to 300 minutes of moderate-intensity aerobic physical activity per week, or 75 to 150 minutes of vigorous-intensity aerobic activity per week, or an equivalent combination. Adults should also do muscle-strengthening activities involving all major muscle groups on 2 or more days per week. Some activity is better than none; people who are inactive can start with small amounts and gradually increase frequency, intensity, and duration."
+	},
+	{
+		"title": "WHO Guidelines on Physical Activity and Sedentary Behaviour (2020): Children and Adolescents",
+		"source_url": "https://www.who.int/publications/i/item/9789240015128",
+		"keywords": ["physical activity", "exercise", "fitness", "children", "child", "adolescent", "teenager", "youth", "minutes", "daily", "moderate", "vigorous", "bone", "muscle"],
+		"text": "Children and adolescents aged 5 to 17 should do an average of at least 60 minutes per day of moderate-to-vigorous, mostly aerobic physical activity across the week. Vigorous aerobic activities, and activities that strengthen muscle and bone, should be included at least 3 days per week."
+	},
+	{
+		"title": "WHO Guidelines on Physical Activity and Sedentary Behaviour (2020): Older Adults",
+		"source_url": "https://www.who.int/publications/i/item/9789240015128",
+		"keywords": ["physical activity", "exercise", "fitness", "walking", "older adults", "older people", "elderly", "65", "balance", "falls", "strength", "weekly"],
+		"text": "Older adults should follow the adult recommendations for aerobic and muscle-strengthening activity when able. Older adults should also do varied, multicomponent physical activity that emphasizes functional balance and strength at moderate or greater intensity on 3 or more days per week to enhance functional capacity and help prevent falls."
+	},
+	{
+		"title": "NHS: Strength exercises",
+		"source_url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+		"reviewed_on": "2024-02-28",
+		"keywords": ["strength", "strength training", "resistance exercise", "build muscle", "muscle", "home workout", "sit to stand", "mini squats", "calf raises", "wall press ups", "biceps curls", "repetitions", "beginner"],
+		"text": "The NHS describes gentle home strength exercises that can support health and mobility, including sit-to-stand, mini-squats, calf raises, wall press-ups, and biceps curls. It advises people to build up slowly and gradually increase repetitions over time, and suggests doing these exercises at least twice a week. Follow the source's demonstrations, use stable support where needed, and keep movements within a comfortable range. This general guide does not prescribe an individual muscle-building plan or promise a particular body shape."
+	},
+	{
+		"title": "WHO: Healthy diet",
+		"source_url": "https://www.who.int/health-topics/healthy-diet",
+		"keywords": ["healthy diet", "healthy eating", "nutrition", "food", "foods", "balanced", "whole grains", "vegetables", "fruit", "legumes", "nuts", "salt", "sugar", "fats"],
+		"text": "WHO describes a healthy diet as one that includes whole grains, vegetables, fruit, legumes, and nuts, and is lower in salt, free sugars, and fats, particularly saturated and trans fats. Healthy diets should be adapted to a person's age, activity, culture, locally available foods, and other needs. This general guidance does not set a personalized calorie or protein target."
+	},
+	{
+		"title": "ISSN Position Stand: protein and exercise (2017)",
+		"source_url": "https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8",
+		"reviewed_on": "2017-06-29",
+		"keywords": ["protein", "protein intake", "grams", "g/kg", "kilograms", "exercise", "exercising", "athletes", "active people", "muscle", "build muscle", "muscle growth", "muscle maintenance", "six pack", "sixpack", "abs"],
+		"text": "The ISSN position stand states that 1.4 to 2.0 grams of protein per kilogram of body weight per day is sufficient for most exercising individuals to build and maintain muscle mass. This range applies to exercising individuals; it is not a personalized target for every person and does not promise visible abs or a six-pack. The position stand is about protein and exercise, not individual medical nutrition advice."
+	},
+	{
+		"title": "CDC: About Sleep",
+		"source_url": "https://www.cdc.gov/sleep/about/index.html",
+		"reviewed_on": "2024-05-15",
+		"keywords": ["sleep", "sleeping", "sleep quality", "rest", "rested", "tired", "waking", "wake up", "bedtime", "caffeine", "screens", "insomnia", "sleep habits", "sleep hygiene"],
+		"text": "CDC says the amount of sleep a person needs changes with age, and healthy sleep includes both enough sleep and good sleep quality. Helpful habits include going to bed and waking up at consistent times, keeping the bedroom quiet, relaxing, and cool, turning off electronic devices at least 30 minutes before bed, avoiding large meals and alcohol before bed, and avoiding caffeine in the afternoon or evening. CDC advises talking with a healthcare provider about regular sleep problems or signs of a sleep disorder."
+	}
+]
